@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花免费看_高清影视在线观看_每日更新片单指南</title>
+<meta name="description" content="探花免费看提供高清影视在线观看体验，汇集每日更新片单、热门剧集与经典电影，支持多端访问与智能筛选，陪你看好片。">
+<meta name="keywords" content="探花免费看,高清影视在线观看,每日更新片单,免费看剧">
+<meta name="theme-color" content="#1f3b73">
+<link rel="canonical" href="https://tianhuakan.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花免费看",
+  "url": "https://tianhuakan.example.com/",
+  "description": "探花免费看，高清影视在线观看平台，每日更新片单，覆盖剧集、电影、综艺与纪录片。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#1f3b73;
+  --brand-2:#2f6fd0;
+  --accent:#f2a33c;
+  --ink:#161c26;
+  --ink-2:#3c4658;
+  --muted:#6b7688;
+  --line:#dfe5ef;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(20,36,64,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#2f5aa8);
+  color:#eef3ff;font-size:.82rem;text-align:center;padding:.45rem 1rem;
+}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.65rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.42rem .72rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e8eefb;color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:44px;height:40px;font-size:1.2rem;cursor:pointer;
+}
+@media (max-width:880px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%;padding:.7rem .6rem;border-radius:8px}
+  .nav-toggle{display:block}
+  .nav{position:relative}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,111,208,.28),transparent 60%),
+    radial-gradient(720px 380px at 96% 10%,rgba(242,163,60,.22),transparent 62%),
+    linear-gradient(180deg,#fbfcff,#eef3fb);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.2vw,1.1rem);max-width:38em}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.1rem;padding:0;list-style:none}
+.badge{
+  background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.8rem;
+  padding:.28rem .7rem;border-radius:999px;box-shadow:0 2px 8px rgba(20,36,64,.05);
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.35rem;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,59,115,.28)}
+.btn-primary:hover{background:#162e5c;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;background:#0f1c33;box-shadow:var(--shadow);
+  position:relative;
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-caption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(180deg,transparent,rgba(11,20,36,.86));
+  color:#eaf0ff;font-size:.86rem;
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+}
+
+/* 通用区块 */
+section{padding:clamp(2rem,4.5vw,3.4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.6rem}
+.section-head .eyebrow{
+  display:inline-block;color:var(--accent);font-weight:700;font-size:.8rem;
+  letter-spacing:.14em;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:#fff}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;box-shadow:0 3px 14px rgba(20,36,64,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6ef}
+.stat strong{display:block;font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* 筛选 + 卡片 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-box{flex:1 1 260px;display:flex;position:relative}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a0b5}
+.search-box .icon{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:#93a0b5}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.88rem;color:var(--muted);margin:0 0 1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .26s cubic-bezier(.2,.7,.3,1),box-shadow .26s,border-color .26s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d6ef}
+.card .thumb{position:relative;overflow:hidden;background:#e8eef8}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(31,59,115,.92);color:#fff;
+  font-size:.74rem;padding:.16rem .55rem;border-radius:999px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;margin:0 0 .35rem}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0 0 .8rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.33rem .8rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.liked{background:#fdeeee;border-color:#f0b9b9;color:#c23a3a}
+.mini-btn.saved{background:#eaf5ef;border-color:#b7dcc6;color:var(--ok)}
+.empty-state{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  transition:box-shadow .25s,border-color .25s,transform .25s;
+}
+.news-item:hover{border-color:#c9d6ef;box-shadow:var(--shadow);transform:translateY(-2px)}
+.news-date{
+  background:#eef3fb;color:var(--brand);border-radius:10px;padding:.45rem .7rem;
+  text-align:center;font-size:.78rem;font-weight:700;min-width:72px;line-height:1.35;
+}
+.news-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+@media (max-width:560px){.news-item{grid-template-columns:1fr}.news-date{justify-self:start}}
+mark{background:#ffefc9;color:inherit;padding:0 .1em;border-radius:3px}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand-2);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* 关于/双栏 */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+@media (max-width:880px){.two-col{grid-template-columns:1fr}}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  box-shadow:0 3px 14px rgba(20,36,64,.05);
+}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.panel li{margin-bottom:.45rem}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:.7rem;font-size:.93rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:#e8eefb;color:var(--brand);font-size:.78rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* CTA 区块 */
+.cta-band{
+  background:linear-gradient(120deg,#1f3b73,#2f6fd0 70%,#3f86e0);
+  color:#eaf1ff;border-radius:20px;padding:clamp(1.6rem,3.5vw,2.6rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .4rem}
+.cta-band p{margin:0;color:#cfdcf5;max-width:52ch}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+
+/* 页脚 */
+.site-footer{background:#101a2c;color:#b9c5d9;padding:clamp(1.8rem,4vw,2.6rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#b9c5d9;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.foot-bottom{
+  border-top:1px solid #22314b;margin-top:1.4rem;padding-top:1rem;font-size:.82rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8194b1;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* 回顶 & Toast */
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;z-index:70;
+  box-shadow:0 10px 24px rgba(31,59,115,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:#162e5c}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#101a2c;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  z-index:90;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:0 12px 30px rgba(11,20,36,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">探花免费看 · 每日更新片单，高清影视在线观看更省心</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="探花免费看 首页">
+      <span class="mark" aria-hidden="true">探</span>
+      <span>探花免费看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">首页</a></li>
+      <li><a href="#picks">片单精选</a></li>
+      <li><a href="#news">更新资讯</a></li>
+      <li><a href="#guide">观影指南</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#about">关于我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <ul class="badge-row">
+          <li class="badge">每日更新片单</li>
+          <li class="badge">高清影视在线观看</li>
+          <li class="badge">多端自适应</li>
+        </ul>
+        <h1>探花免费看：把好片留在手边的观影入口</h1>
+        <p class="lead">探花免费看是一份长期维护的片单与观影指南，围绕剧集、电影、综艺与纪录片整理每日更新内容。我们关心的是你打开页面之后能不能快速找到想看的作品：清晰的分类、可读的简介、稳定的加载速度，以及不带干扰的阅读体验。</p>
+        <p class="lead">从当季热播到冷门佳作，探花免费看按题材与时长归拢作品信息，配合关键词筛选与收藏功能，让“今天看什么”不再是一件费神的事。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#picks">查看今日片单 →</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院屏幕亮起，探花免费看每日更新片单带来的观影氛围">
+        <figcaption class="hero-caption">片单每日刷新，探花免费看陪你从一句简介里挑出今晚的好片。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>1280+</strong><span>已收录作品条目</span></div>
+        <div class="stat"><strong>24 小时</strong><span>片单更新节奏</span></div>
+        <div class="stat"><strong>4 端</strong><span>手机 / 平板 / 电脑 / 电视</span></div>
+        <div class="stat"><strong>9.2</strong><span>编辑推荐平均评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片单精选 -->
+  <section id="picks" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Editorial Picks</span>
+        <h2>今日片单精选：按题材快速挑片</h2>
+        <p>探花免费看的编辑团队每天从更新队列中挑出值得一看的作品，并按照“想看什么状态”来归类。你可以直接搜索片名关键词，也可以点击下方标签筛选。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="pickSearch">搜索片单标题或简介关键词</label>
+          <input id="pickSearch" type="search" placeholder="输入片名、题材或关键词，例如：悬疑 / 都市 / 治愈" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="片单标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false" type="button">悬疑</button>
+          <button class="chip" data-filter="都市" aria-pressed="false" type="button">都市</button>
+          <button class="chip" data-filter="治愈" aria-pressed="false" type="button">治愈</button>
+          <button class="chip" data-filter="纪录" aria-pressed="false" type="button">纪录</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 8 条精选片单。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="悬疑" data-keywords="悬疑 都市 推理 深夜 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="夜幕下的城市街景，探花免费看悬疑剧集片单配图">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾港回声》第一季</h3>
+            <p>十二集短剧，以一桩旧案为线索串起小城人情。节奏克制，适合睡前两集连看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="312">👍 <span>312</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市" data-keywords="都市 职场 群像 现实 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="城市写字楼中的人物群像，探花免费看都市职场剧片单配图">
+            <span class="tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>《七点半的会议室》</h3>
+            <p>写尽一群普通职场人的坚持与退让，台词密度高，适合边看边讨论。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="248">👍 <span>248</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈" data-keywords="治愈 生活 慢节奏 家庭 电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&q=70" alt="清晨光线洒在窗台上的静谧场景，探花免费看治愈系电影配图">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>《沿海公路慢行》</h3>
+            <p>一部关于修补关系的公路片，画面干净，配乐轻缓，适合周末午后观看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="187">👍 <span>187</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录" data-keywords="纪录 自然 城市 观察 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="阳光穿过林间的高大树木，探花免费看自然纪录片配图">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>《四季节律》</h3>
+            <p>六集自然观察纪录片，用固定机位记录同一片林地在一年中的变化。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="402">👍 <span>402</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-keywords="悬疑 罪案 双线 反转 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="夜色中透着微光的山道，探花免费看罪案悬疑片单配图">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>《山道十七公里》</h3>
+            <p>双时间线叙事，每集结尾留钩子，适合一口气追完，注意别熬夜。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="276">👍 <span>276</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市" data-keywords="都市 喜剧 轻喜 生活 剧集">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=70" alt="咖啡馆里交谈的年轻人群像，探花免费看都市轻喜剧配图">
+            <span class="tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>《楼下那家店》</h3>
+            <p>轻喜剧群像，一家小店串联周围人的日常，笑点来自生活本身。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="163">👍 <span>163</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="治愈" data-keywords="治愈 美食 日常 温暖 综艺">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=640&q=70" alt="暖色调餐桌上摆好的家常菜肴，探花免费看治愈系美食综艺配图">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>《一碗热汤的距离》</h3>
+            <p>美食与访谈结合的慢综艺，每期探访一位普通人的厨房与故事。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="221">👍 <span>221</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录" data-keywords="纪录 人文 手艺 匠人 纪录片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=640&q=70" alt="手工艺人专注打磨作品的近景，探花免费看人文纪录片配图">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>《手上的时间》</h3>
+            <p>走访八位手艺人，记录一件器物从选料到成型的完整过程。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="195">👍 <span>195</span></button>
+              <button class="mini-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>更新资讯与片单解析</h2>
+        <p>每天的新增内容与调整记录都在这里，方便你判断哪些片单值得点开。也可以先搜索“悬疑”或“纪录”查看对应解析。</p>
+      </div>
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-keywords="悬疑 短剧 上新 片单">
+          <div class="news-date">12-03<br>2026</div>
+          <div>
+            <h3>悬疑短剧《雾港回声》第二季回归，片单新增十二集</h3>
+            <p>探花免费看同步补全了第二季的剧集简介与分集看点，延续第一季克制叙事风格，人物关系线更为密集，适合连续观看。</p>
+          </div>
+        </article>
+        <article class="news-item" data-keywords="纪录 自然 季节 片单">
+          <div class="news-date">12-02<br>2026</div>
+          <div>
+            <h3>纪录片《四季节律》完成高清重制，画质细节更清晰</h3>
+            <p>本次更新重点在色彩还原与暗部细节，林间的光线变化与夜行生物段落都有明显提升，片单条目已标注版本信息。</p>
+          </div>
+        </article>
+        <article class="news-item" data-keywords="都市 职场 群像 讨论">
+          <div class="news-date">12-01<br>2026</div>
+          <div>
+            <h3>都市剧回温：《七点半的会议室》引发职场话题讨论</h3>
+            <p>不少观众围绕剧中“要不要坚持”的情节展开讨论，探花免费看整理了相关角色成长脉络，帮助新观众快速进入剧情。</p>
+          </div>
+        </article>
+        <article class="news-item" data-keywords="治愈 综艺 美食 更新">
+          <div class="news-date">11-30<br>2026</div>
+          <div>
+            <h3>慢综艺《一碗热汤的距离》更新第五期，探访家常味道</h3>
+            <p>本期拍摄于清晨的菜市场与老城区厨房，镜头语言朴素，配合简短的访谈，是探花免费看片单中偏轻松的一档。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="newsEmpty" hidden>没有匹配的资讯条目，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Guide</span>
+        <h2>观影指南：怎样用探花免费看高效挑片</h2>
+        <p>工具的价值在于减少选择成本，而不是制造更多犹豫。下面几条经验来自日常使用习惯的整理。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>三个挑片小习惯</h3>
+          <p>先看时长，再看题材，最后看简介里的情绪词。三十秒之内基本能判断作品与自己当晚的状态是否匹配。</p>
+          <ul class="checklist" style="list-style:none;padding:0;margin:1rem 0 0">
+            <li><span>按心情筛选：想放松就选治愈与轻喜剧，想投入就选悬疑与纪录。</span></li>
+            <li><span>按时间筛片：不足一小时优先短片与单集剧，两小时以上留给周末。</span></li>
+            <li><span>善用收藏：把暂时没空的片单先收藏，探花免费看会在条目更新时保留你的标记。</span></li>
+          </ul>
+          <p style="margin-top:1rem">片单的排序并不代表绝对优劣，更多是一种编辑视角。你也可以用搜索框精确查找熟悉的关键词，页面会即时过滤出对应条目。</p>
+        </div>
+        <aside class="panel">
+          <h3>页面使用要点</h3>
+          <ul>
+            <li>片单支持关键词即时筛选，输入后无需刷新。</li>
+            <li>标签按钮可以组合判断题材方向，点击“全部”恢复完整列表。</li>
+            <li>点赞与收藏状态仅保存在当前浏览器，方便下次继续整理。</li>
+            <li>资讯条目同样接受关键词过滤，便于定位某次更新内容。</li>
+            <li>窄屏下导航自动折叠，点击右上角按钮展开菜单。</li>
+          </ul>
+          <p style="margin-top:1rem;color:var(--muted);font-size:.9rem">阅读与观看环境各异，建议在明亮环境下控制单次时长，让片单陪伴而非占据你的休息时间。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于探花免费看的片单结构、更新节奏与使用方式，这里集中回答。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>探花免费看的片单多久更新一次？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">片单与资讯基本保持每日巡检，遇到新剧集上线或版本调整会在当天补全条目信息。具体节奏以首页与更新资讯栏目为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>卡片上的点赞和收藏是什么意思？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">点赞用于表达对这组片单内容的认可，数字会即时变化；收藏则是一个本地标记，方便你之后回来继续挑选，两次点击可取消。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>搜索框能搜哪些内容？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">片单搜索匹配片名、题材标签与简介关键词；资讯搜索匹配标题与正文关键词。输入即过滤，命中项会高亮显示，未命中时会给出提示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么有些页面上加载较慢？</span>
+            <span class="plus" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a">页面图片采用按需加载与压缩处理，移动网络环境下首次打开可能需要短暂等待。切换网络或稍作停留后刷新，通常可以恢复正常速度。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="alt-bg">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>关于探花免费看的片单维护</h2>
+          <p>我们持续整理剧集、电影、综艺与纪录片的条目信息，打磨检索与筛选体验，让每日更新片单更方便被找到。所有内容以观影决策为核心，不追求堆砌。</p>
+        </div>
+        <a class="btn btn-ghost" href="#top">回到顶部</a>
+      </div>
+      <div class="two-col" style="margin-top:2rem">
+        <div class="panel">
+          <h3>我们关注什么</h3>
+          <p>第一是信息的准确与时效，第二是页面的可读性，第三是筛选效率。文字叙述尽量具体，减少空泛形容词，让每一次点击都有明确的结果。</p>
+          <p>如果你在片单中发现了信息偏差或希望补充某个题材，欢迎通过页脚联系方式反馈，我们会定期复核条目描述。</p>
+        </div>
+        <div class="panel">
+          <h3>使用约定</h3>
+          <ul>
+            <li>片单评分为编辑视角，仅供观影决策参考。</li>
+            <li>点赞、收藏等交互状态由浏览器本地保存。</li>
+            <li>页面不含干扰性弹窗，优先保证阅读与筛选流畅。</li>
+            <li>建议使用现代浏览器，获得完整的自适应体验。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>探花免费看</h3>
+        <p style="font-size:.9rem">一个围绕片单整理与观影指南展开的内容站点，持续更新高清影视相关条目，帮助你在海量选择中快速定位想看的作品。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#picks">片单精选</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#picks">片单筛选说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 探花免费看 · 每日更新片单与观影指南</span>
+      <span>内容仅用于观影信息整理与交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 片单：标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('pickSearch');
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function highlight(el, term){
+    var html = el.getAttribute('data-raw') || el.textContent;
+    el.setAttribute('data-raw', html);
+    if(!term){ el.textContent = html; return; }
+    var safe = term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    var re = new RegExp('(' + safe + ')','gi');
+    el.innerHTML = html.replace(re, '<mark>$1</mark>').replace(/&(?![a-z]+;|#\d+;)/g,'&amp;');
+  }
+
+  function applyCards(){
+    var term = searchInput.value.trim();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var termOk = !term || keys.toLowerCase().indexOf(term.toLowerCase()) > -1;
+      var visible = tagOk && termOk;
+      card.hidden = !visible;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+      var h3 = card.querySelector('h3');
+      if(h3) highlight(h3, term);
+    });
+    var empty = document.getElementById('emptyCards');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.className = 'empty-state';
+        empty.id = 'emptyCards';
+        empty.textContent = '没有找到匹配的片单，试试“悬疑”“都市”或清空关键词。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){ empty.remove(); }
+    filterNote.textContent = '当前匹配 ' + shown + ' 条精选片单' + (term ? '（关键词：' + term + '）' : '') + (activeFilter !== 'all' ? '，标签：' + activeFilter : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyCards();
+    });
+  });
+  searchInput.addEventListener('input', applyCards);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞这组片单' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，下次可直接回来找' : '已取消收藏');
+    });
+  });
+
+  /* 资讯搜索过滤 */
+  var newsInput = searchInput; // 复用同一搜索框对资讯做二次过滤
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var newsEmpty = document.getElementById('newsEmpty');
+  function applyNews(){
+    var term = newsInput.value.trim().toLowerCase();
+    var shown = 0;
+    newsItems.forEach(function(item){
+      var text = ((item.getAttribute('data-keywords') || '') + ' ' + item.textContent).toLowerCase();
+      var ok = !term || text.indexOf(term) > -1;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    newsEmpty.hidden = shown !== 0;
+  }
+  newsInput.addEventListener('input', applyNews);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
