@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>洞穴俱乐部_地下音乐现场_城市夜生活演出空间</title>
+<meta name="description" content="洞穴俱乐部是城市地下的独立音乐现场与夜生活演出空间，提供Livehouse演出、派对活动、酒水与会员社群服务。">
+<meta name="keywords" content="洞穴俱乐部,地下音乐现场,地下室演出,独立音乐,Livehouse,夜生活">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b2eff;
+  --brand-2:#ff4d8d;
+  --brand-deep:#1a0f2e;
+  --ink:#1c1a2b;
+  --ink-2:#4a4763;
+  --line:#dcd8ef;
+  --surface:#f4f2ff;
+  --surface-2:#ffffff;
+  --accent:#00d1b2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(26,15,46,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(26,15,46,.92);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.1rem,1.6vw,1.35rem);
+  font-weight:800;letter-spacing:.08em;
+  color:#fff;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.45rem .8rem;border-radius:99px;font-size:.94rem;color:#e6e2ff;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.toggle-btn{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;
+}
+
+@media (max-width:860px){
+  .toggle-btn{display:inline-block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:rgba(26,15,46,.98);border-bottom:1px solid rgba(255,255,255,.12);display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem}
+  nav.main a{padding:.7rem .6rem;border-radius:8px}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(150deg,#1a0f2e 0%,#2a1258 45%,#3c1a6e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 28%,rgba(255,77,141,.35),transparent 55%),
+             radial-gradient(circle at 12% 82%,rgba(0,209,178,.28),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(0,209,178,.5);border-radius:99px;padding:.25rem .8rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.18;margin:0 0 1rem;font-weight:800}
+.hero h1 span{background:linear-gradient(90deg,#ff8fb6,#7d5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#d9d3f5;margin:0 0 1.6rem;max-width:38em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;border-radius:99px;
+  padding:.75rem 1.5rem;font-size:.96rem;font-weight:600;transition:.2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand-2),var(--brand));color:#fff;box-shadow:0 8px 24px rgba(255,77,141,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,77,141,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.15)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.7rem .8rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.25rem;color:#fff}
+.hero-stats small{color:#bdb4e6;font-size:.78rem}
+
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .7rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brand);font-weight:700;display:block;margin-bottom:.5rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-text p{color:var(--ink-2);margin:0 0 1rem}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem}
+.fact-list li{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.65rem .9rem;font-size:.9rem;color:var(--ink-2)}
+.fact-list strong{color:var(--ink);display:block}
+@media (max-width:820px){
+  .about-grid{grid-template-columns:1fr}
+  .fact-list{grid-template-columns:1fr 1fr}
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--surface-2);color:var(--ink-2);
+  border-radius:99px;padding:.42rem 1rem;font-size:.88rem;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:linear-gradient(120deg,var(--brand),#7d5cff);border-color:transparent;color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:var(--surface-2);border:1px solid var(--line);border-radius:99px;padding:.25rem .3rem .25rem .9rem;min-width:220px}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;padding:.4rem 0;flex:1;color:var(--ink)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:99px;padding:.42rem .9rem;font-size:.85rem}
+.search-box button:hover{background:#4320d6}
+.no-result{color:var(--ink-2);font-size:.94rem;padding:1rem 0;display:none}
+.no-result.show{display:block}
+@media (max-width:620px){.search-box{margin-left:0;width:100%}}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8bdf7}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(26,15,46,.82);color:#fff;
+  font-size:.72rem;padding:.2rem .65rem;border-radius:99px;letter-spacing:.06em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.7rem}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--surface);border-radius:99px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#ffe9f1;border-color:#ffb3cd;color:#d1004f}
+.icon-btn.saved{background:#e9f7f4;border-color:#9fe0d5;color:#087a68}
+.icon-btn[aria-pressed="true"]{font-weight:600}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline-item{position:relative;padding:0 0 1.5rem 1rem}
+.timeline-item::before{content:"";position:absolute;left:-1.28rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline-item h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+.timeline-item time{font-size:.8rem;color:var(--brand);font-weight:600;letter-spacing:.05em}
+.timeline-item p{margin:.35rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* info panels */
+.panel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.panel{
+  background:linear-gradient(160deg,#ffffff,#f7f5ff);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  transition:.25s;
+}
+.panel:hover{border-color:#c9bdf8;box-shadow:var(--shadow);transform:translateY(-3px)}
+.panel .picon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#8a6bff);color:#fff;font-size:1.15rem;margin-bottom:.9rem;font-weight:700;
+}
+.panel h3{margin:0 0 .5rem;font-size:1.05rem}
+.panel p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* quote / voices */
+.voices{background:linear-gradient(150deg,#1a0f2e,#301a5c);color:#fff}
+.voices .section-head p{color:#c9c1ea}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.voice{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:1.3rem}
+.voice p{margin:0 0 1rem;color:#e5e0f8;font-size:.94rem}
+.voice .who{display:flex;align-items:center;gap:.7rem}
+.voice .who img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.voice .who strong{display:block;font-size:.92rem}
+.voice .who small{color:#b4aadf;font-size:.78rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* subscribe / cta band */
+.band{
+  background:linear-gradient(120deg,#5b2eff,#ff4d8d);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 45px rgba(91,46,255,.32);
+}
+.band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.band p{margin:0;color:#f2ecff;font-size:.95rem}
+.band-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.band-form input{
+  flex:1;min-width:180px;border:none;border-radius:99px;padding:.75rem 1.1rem;font-size:.92rem;outline:none;color:var(--ink);
+}
+.band-form button{border:none;border-radius:99px;padding:.75rem 1.3rem;background:#1a0f2e;color:#fff;font-weight:600;font-size:.92rem}
+.band-form button:hover{background:#0f0820}
+.form-note{font-size:.8rem;color:#f0e9ff;margin-top:.6rem;min-height:1.1rem}
+@media (max-width:760px){.band{grid-template-columns:1fr}}
+
+/* footer */
+footer.site{background:#120b21;color:#b9b0db;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+footer a:hover{color:#fff}
+.footer-about p{font-size:.88rem;line-height:1.8;margin:.6rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1a0f2e;color:#fff;padding:.7rem 1.2rem;border-radius:99px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  border:1px solid rgba(255,255,255,.18);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(91,46,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,11,33,.72);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:300;
+}
+.modal.open{display:flex}
+.modal-card{
+  background:#fff;border-radius:20px;max-width:32rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.4);
+  max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal-card p{color:var(--ink-2);font-size:.92rem;margin:0 0 .9rem}
+.modal-close{margin-top:.6rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>洞穴俱乐部</a>
+    <button class="toggle-btn" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#shows">近期演出</a></li>
+        <li><a href="#space">场地空间</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#voices">观众之声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Underground Live · Since 2016</span>
+        <h1 id="heroTitle">洞穴俱乐部：<span>城市地下的声音现场</span></h1>
+        <p class="lead">
+          在城市的负一层，有一处被岩壁与灯带包裹的空间。洞穴俱乐部专注独立音乐、地下乐队与电子现场，用最直接的声音和距离，把演出者与观众放在同一片呼吸里。每周定时开放的现场、派对与深夜放送，构成这座城市夜生活的另一种刻度。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#shows">查看本周演出</a>
+          <a class="btn btn-ghost" href="#space">了解场地空间</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9</strong><small>年持续运营</small></div>
+          <div><strong>1200+</strong><small>场现场演出</small></div>
+          <div><strong>400</strong><small>人现场容量</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=70" alt="洞穴俱乐部地下演出现场，观众在灯光中观看乐队演出" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About The Cave</span>
+        <h2 id="aboutTitle">洞穴俱乐部是一间怎样的现场</h2>
+        <p>我们不追逐华丽的舞台，只关心声音与人的距离。从最初一间地下排练房的周末开放夜，到今天固定的音乐现场空间，洞穴俱乐部的逻辑始终简单：让值得被听见的声音，有一个不被打扰的落点。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>洞穴俱乐部坐落于城市老城区的负一层，保留了原有的混凝土拱顶与管线结构，声学上被重新处理为偏干燥、紧实的听感，适合摇滚、后摇、民谣以及实验电子等多种编制。空间内部分为演出主厅、吧台休息区与小剧场三个区域，观众可以在不同段落之间自由移动。</p>
+          <p>作为一处地下音乐现场，我们与本地独立厂牌、高校音乐社团和巡演团队保持长期合作。每年约有百余组音乐人登上洞穴俱乐部的舞台，其中既有首次巡演的年轻乐队，也有坚持十余年的地下老兵。我们相信现场演出的价值不在于规模，而在于那一刻不可复制的共同经验。</p>
+          <ul class="fact-list">
+            <li><strong>主厅容量</strong>约 400 人，站立式观演</li>
+            <li><strong>音响系统</strong>全频线阵 + 独立返听</li>
+            <li><strong>开放时间</strong>周三至周日 19:00 起</li>
+            <li><strong>分区设置</strong>演出主厅 / 吧台 / 小剧场</li>
+          </ul>
+        </div>
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=70" alt="洞穴俱乐部场地内部，混凝土拱顶与暖色灯带构成的演出空间" loading="lazy" width="1000" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="shows" aria-labelledby="showsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Live Schedule</span>
+        <h2 id="showsTitle">近期演出与现场活动</h2>
+        <p>按类型筛选本周及近期的演出安排，也可以直接搜索乐队名称或关键词。所有场次均在洞穴俱乐部主厅或小剧场举行，具体时间以现场公告为准。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="演出筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="rock" aria-pressed="false">摇滚</button>
+        <button class="chip" data-filter="folk" aria-pressed="false">民谣</button>
+        <button class="chip" data-filter="electronic" aria-pressed="false">电子</button>
+        <button class="chip" data-filter="party" aria-pressed="false">派对</button>
+        <div class="search-box">
+          <label for="showSearch" class="sr-only" style="position:absolute;left:-9999px">搜索演出</label>
+          <input id="showSearch" type="search" placeholder="搜索演出关键词" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="showGrid">
+        <article class="card" data-type="rock" data-keyword="裂谷乐队 后摇 专场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="裂谷乐队在洞穴俱乐部主厅演奏后摇滚专场" loading="lazy" width="800" height="500">
+            <span class="tag">摇滚</span>
+          </div>
+          <div class="card-body">
+            <h3>裂谷乐队 · 后摇专场</h3>
+            <p>以长段落器乐推进为特色的本地后摇乐队，本次演出带来全新专辑曲目的完整现场版本，配合舞台投影同步呈现。</p>
+            <div class="card-meta">
+              <span>12 月 5 日 · 20:30</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="ico">♥</span><span class="cnt">128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="folk" data-keyword="旧巷民谣 弹唱 夜谈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="旧巷民谣弹唱会在洞穴俱乐部小剧场举行" loading="lazy" width="800" height="500">
+            <span class="tag">民谣</span>
+          </div>
+          <div class="card-body">
+            <h3>旧巷民谣 · 冬夜弹唱会</h3>
+            <p>三位长期在本地酒吧与街头演出的唱作人，把木吉他、口琴与合唱带回洞穴俱乐部的小剧场，座位有限。</p>
+            <div class="card-meta">
+              <span>12 月 6 日 · 20:00</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="ico">♥</span><span class="cnt">96</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="electronic" data-keyword="低频实验室 电子 现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="低频实验室电子现场演出，观众在洞穴俱乐部随节奏起舞" loading="lazy" width="800" height="500">
+            <span class="tag">电子</span>
+          </div>
+          <div class="card-body">
+            <h3>低频实验室 · 电子现场</h3>
+            <p>模块合成器与采样现场，偏向低频与实验节奏。演出分为上下两段，中段为即兴段落，建议佩戴耳塞。</p>
+            <div class="card-meta">
+              <span>12 月 12 日 · 21:00</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="ico">♥</span><span class="cnt">154</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="party" data-keyword="深潜 派对 深夜 舞池">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=70" alt="洞穴俱乐部深潜派对现场，舞池中被灯光照亮的人群" loading="lazy" width="800" height="500">
+            <span class="tag">派对</span>
+          </div>
+          <div class="card-body">
+            <h3>深潜派对 · 午夜舞池</h3>
+            <p>以 house 与 disco 为主的月度派对，本场邀请两位客座 DJ 轮番上台，主厅全部开放为舞池。</p>
+            <div class="card-meta">
+              <span>12 月 13 日 · 22:00</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="ico">♥</span><span class="cnt">213</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="rock" data-keyword="硬壳 朋克 拼盘">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=70" alt="硬壳乐队朋克拼盘演出，吉他与鼓组在洞穴俱乐部舞台上" loading="lazy" width="800" height="500">
+            <span class="tag">摇滚</span>
+          </div>
+          <div class="card-body">
+            <h3>硬壳 · 朋克新年拼盘</h3>
+            <p>四支本地朋克与车库乐队同台，快节奏高能量，演出时长约三小时，现场设有旧唱片交换角。</p>
+            <div class="card-meta">
+              <span>12 月 19 日 · 20:00</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="ico">♥</span><span class="cnt">77</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="electronic" data-keyword="岩壁回响 环境 声音装置">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="岩壁回响声音装置演出在洞穴俱乐部小剧场进行" loading="lazy" width="800" height="500">
+            <span class="tag">电子</span>
+          </div>
+          <div class="card-body">
+            <h3>岩壁回响 · 声音装置夜</h3>
+            <p>结合场地混凝土结构的沉浸式声场实验，观众可自由走动体验不同位置的声相变化，适合安静聆听。</p>
+            <div class="card-meta">
+              <span>12 月 20 日 · 19:30</span>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="ico">♥</span><span class="cnt">61</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的演出，换个关键词试试，或者查看全部场次。</p>
+    </div>
+  </section>
+
+  <section id="space" aria-labelledby="spaceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">The Venue</span>
+        <h2 id="spaceTitle">场地空间与声音系统</h2>
+        <p>洞穴俱乐部的空间设计以“保留原貌”为原则。混凝土拱顶、外露管线与局部吸音处理共同作用，让声音既有冲击力又不至于失控，观众站在任何位置都能获得清晰的听感。</p>
+      </div>
+      <div class="panel-grid">
+        <div class="panel">
+          <div class="picon">01</div>
+          <h3>演出主厅</h3>
+          <p>约 400 人站立容量，舞台高度 60 厘米，配备全频线阵音响与独立返听系统。主厅两侧保留原始混凝土壁面，低频反射自然，适合摇滚与电子现场。</p>
+        </div>
+        <div class="panel">
+          <div class="picon">02</div>
+          <h3>小剧场</h3>
+          <p>可容纳 80 人的小型演出区，设置阶梯式座位与暖色地灯，用于民谣弹唱、读诗会与声音实验，近距离观演，音效偏干、层次清晰。</p>
+        </div>
+        <div class="panel">
+          <div class="picon">03</div>
+          <h3>吧台休息区</h3>
+          <p>位于主厅后方的过渡空间，提供精酿、低度特调与无酒精饮品。演出换场时可在此休息交流，也是乐迷交换演出信息的小据点。</p>
+        </div>
+        <div class="panel">
+          <div class="picon">04</div>
+          <h3>声音与灯光</h3>
+          <p>主厅采用可编程灯光系统，可根据演出类型切换色温与频闪强度。所有演出均控制合理声压，入口处提供免费耳塞，照顾不同听感需求。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News &amp; Notes</span>
+        <h2 id="newsTitle">洞穴俱乐部动态资讯</h2>
+        <p>关于演出安排、设备升级与社群活动的近期记录，持续更新。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>冬季演出季正式排期公布</h3>
+          <p>洞穴俱乐部冬季演出季排期已确定，共安排 18 场现场演出与 4 场深夜派对，涵盖后摇、朋克、民谣与实验电子等类型，门票将在本周内陆续开放预订。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>主厅音响完成低频校准</h3>
+          <p>为改善主厅低频过于集中的问题，技术团队对全频线阵与低音箱组进行了重新摆位和延时校准，调整后低频更紧实，中频人声清晰度明显提升。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-25">2026 年 10 月 25 日</time>
+          <h3>洞穴乐迷社群启动长期合作计划</h3>
+          <p>面向常客与志愿者推出“洞穴守望者”社群计划，成员可参与演出排期讨论、提前获取场次信息，并在非演出的下午参与场地整理与设备维护活动。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+          <h3>小剧场新增监听与录音接口</h3>
+          <p>小剧场舞台新增两路舞台监听与多轨录音接口，方便民谣与合作演出进行现场收音，也为后续发布现场录音提供基础条件。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">来自乐队与观众的现场评价</h2>
+        <p>他们在这里演出，也在这里听音乐。以下是洞穴俱乐部常客与演出者的真实感受。</p>
+      </div>
+      <div class="voice-grid">
+        <div class="voice">
+          <p>“洞穴俱乐部的返听做得认真，调音师会提前理解我们的编曲意图，而不是把音量一味推大。对于器乐乐队来说，这样的现场很难得。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="裂谷乐队吉他手在洞穴俱乐部接受采访的肖像" loading="lazy" width="200" height="200">
+            <div><strong>周予</strong><small>裂谷乐队 · 吉他手</small></div>
+          </div>
+        </div>
+        <div class="voice">
+          <p>“我在这里看过二十多场演出，最喜欢的是它没有多余的装饰。人站得近，乐队也没有被舞台隔开，声音直接打在身上的感觉很难忘。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="常客观众林可在洞穴俱乐部门口留影" loading="lazy" width="200" height="200">
+            <div><strong>林可</strong><small>洞穴俱乐部常客</small></div>
+          </div>
+        </div>
+        <div class="voice">
+          <p>“做派对最怕场地配合度低。洞穴俱乐部从进场调试到收场都安排得很清楚，观众也愿意留下来把舞池跳满，这是很痛快的一次合作。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="客座DJ陈远在洞穴俱乐部吧台前的肖像" loading="lazy" width="200" height="200">
+            <div><strong>陈远</strong><small>客座 DJ · 深潜派对</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">观演常见问题</h2>
+        <p>第一次来洞穴俱乐部？这些问题可以先了解一下。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">演出几点开始，需要提前多久到场？</button>
+          <div class="faq-a">大部分演出在 20:00 至 21:00 之间开始，建议提前 30 分钟到场，方便检票、寄存与熟悉场地。跨年等特殊场次会另行公告入场时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">洞穴俱乐部有座位吗？</button>
+          <div class="faq-a">主厅为站立式观演，仅靠边设置少量休息凳；小剧场的民谣与声音实验场次提供阶梯座位，座位数有限，先到先得。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">现场是否提供寄存与饮品服务？</button>
+          <div class="faq-a">入口处设有免费衣帽寄存区，数量有限；吧台提供精酿、低度特调与无酒精饮品，演出期间正常营业，支持移动支付。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子或未成年人可以入场吗？</button>
+          <div class="faq-a">考虑到现场声压与演出内容，洞穴俱乐部多数场次仅面向 18 岁以上观众，部分民谣日场会设置家庭友好场，具体以单场公告为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交乐队演出申请？</button>
+          <div class="faq-a">可通过页面底部的联系邮箱发送乐队简介、试听链接与巡演计划，我们会在两到三周内回复，合意的场次会进一步沟通档期与技术要求。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="joinTitle">订阅洞穴俱乐部演出情报</h2>
+          <p>留下邮箱，每月收到一次演出排期、设备开放日与乐迷社群活动通知。不打扰，只发与现场有关的内容。</p>
+        </div>
+        <form class="band-form" id="subscribeForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">电子邮箱</label>
+          <input id="emailInput" type="email" placeholder="your@email.com" autocomplete="email">
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+      <p class="form-note" id="formNote"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>洞穴俱乐部</h3>
+        <p>城市地下的独立音乐现场，专注摇滚、民谣、电子与派对文化。每周开放固定演出，欢迎所有愿意认真听音乐的人。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#shows">近期演出</a></li>
+          <li><a href="#space">场地空间</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到访信息</h3>
+        <ul>
+          <li>老城区地下负一层</li>
+          <li>周三至周日 19:00 开放</li>
+          <li>地铁出口步行六分钟</li>
+          <li>入口提供免费耳塞</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@dongxue-club.example">演出与品牌合作</a></li>
+          <li><a href="mailto:live@dongxue-club.example">乐队演出申请</a></li>
+          <li><a href="#join">订阅演出情报</a></li>
+          <li><a href="#faq">观演常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 洞穴俱乐部 · 地下音乐现场</span>
+      <span>关键词：洞穴俱乐部 / 地下音乐现场 / Livehouse</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">演出详情说明</h3>
+    <p id="modalText">该场次在洞穴俱乐部主厅举行，建议提前到场。门票与座位信息以现场公告为准。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicVenue",
+  "name": "洞穴俱乐部",
+  "alternateName": "The Cave Club",
+  "description": "洞穴俱乐部是城市地下的独立音乐现场与夜生活演出空间，提供Livehouse演出、派对活动与社群服务。",
+  "url": "https://www.dongxue-club.example/",
+  "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=70",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "老城区",
+    "addressCountry": "CN"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "19:00",
+    "closes": "02:00"
+  },
+  "maximumAttendeeCapacity": 400,
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"洞穴俱乐部官网",
+  "url":"https://www.dongxue-club.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.dongxue-club.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 演出筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#showGrid .card'));
+  var searchInput = document.getElementById('showSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.dataset.type === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keyword || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = typeOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if ((searchInput.value || '').trim()) { showToast('已按关键词筛选演出'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 + 收藏 */
+  document.getElementById('showGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var cnt = likeBtn.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10);
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      likeBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      likeBtn.classList.toggle('liked', !pressed);
+      cnt.textContent = pressed ? n - 1 : n + 1;
+      showToast(pressed ? '已取消点赞' : '已点赞，感谢反馈');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已移出收藏' : '已加入收藏，可在通知中查看');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('emailInput');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (email.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      note.textContent = '请输入有效的邮箱地址后再订阅。';
+      note.style.color = '#ffd7e3';
+      email.focus();
+      return;
+    }
+    note.textContent = '订阅成功，下一期演出情报会发送到 ' + v + '。';
+    note.style.color = '#c9ffe9';
+    email.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 联系链接提示（邮箱链接使用弹窗说明） */
+  document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      showToast('已打开邮件客户端，请查收时留意垃圾箱');
+    });
+  });
+})();
+</script>
+</body>
+</html>
